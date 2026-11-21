@@ -57,12 +57,12 @@ automated tests (including XSS and access-control cases) · AI coding agents wor
 
 | Project | Highlights |
 |---|---|
+| **Conecta** _(private repository)_ | Real-time customer support web chat: embeddable widget (Shadow DOM + iframe) and agent dashboard in **React + Vite**, **Fastify + Socket.IO** backend in **TypeScript**, Argon2id sessions, CSRF/CSP hardening, multi-tenant isolation tests, CI with **Playwright E2E**, gitleaks and non-root Docker image |
 | [**projeto-churn**](https://github.com/carlosjc31/projeto-churn) | Telecom churn prediction with an MLOps setup on **Azure** (Container Registry, App Service, managed MySQL), Docker, CI/CD and **FinOps** automation that shuts resources down after hours |
 | [**smartroute-logistics**](https://github.com/carlosjc31/smartroute-logistics) | Delivery ETA prediction: **Java 21 / Spring Boot 3** (hexagonal architecture) + **Python / FastAPI** ML service + React |
 | [**agende-backend**](https://github.com/carlosjc31/agende-backend) · [**agende-frontend**](https://github.com/carlosjc31/agende-frontend) | Healthcare scheduling: **Spring Security + JWT**, role-based access, AES encryption at rest for patient data; mobile app in **React Native + Expo** |
 | [**deploy-aws-agenda**](https://github.com/carlosjc31/deploy-aws-agenda) | Full stack Angular + Spring Boot app deployed on **AWS EC2** with Docker and Nginx |
 | [**devops-app**](https://github.com/carlosjc31/devops-app) | CI/CD pipeline with GitHub Actions: tests, health check and Docker image tagged by commit SHA |
-| [**network-project**](https://github.com/carlosjc31/network-project) | Corporate network design: VLANs, CIDR subnetting, ACLs, port security, LACP and RSTP |
 
 ## 🛠️ Tech stack
 
