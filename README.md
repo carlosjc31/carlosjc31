@@ -38,7 +38,7 @@ faster without lowering the bar.
 
 ## 💼 Professional work — Grupo OC
 
-Private repositories, built in collaboration with [@Calebe-Dev](https://github.com/Calebe-Dev).
+Private repositories, built in collaboration with [@grupooc](https://github.com/grupooc).
 
 | Product | What I do | Stack |
 |---|---|---|
