@@ -2,7 +2,7 @@
 
 # José Carlos Carneiro
 
-**Systems Analyst · Full Stack & DevOps Engineer · AI-Assisted Engineering**
+**Full Stack Developer · Infrastructure & Cloud (AWS · OCI · Cloudflare) · Automation & AI Agents**
 
 Sorocaba/SP, Brazil 🇧🇷
 
@@ -17,19 +17,20 @@ Open to remote, hybrid or on-site opportunities
 
 ## About me
 
-I bridge business operations and software. After **18 years in industrial process analysis**, I now build and
-run production systems end to end: from the database migration and the API to the Docker image, the edge
-network, the deploy and the backup.
+I build systems end to end: from the code to the infrastructure they run on. After **18 years in industrial
+process analysis**, I understand the business process before proposing the solution, and then I ship it: from the
+database migration and the API to the Docker image, the edge network, the deploy and the backup.
 
 Currently, I develop and operate internal platforms at **Grupo OC**, ship features through an issue-driven workflow
-with code review, and use AI for process automation, under written engineering rules to deliver
+with code review, and build AI agents with the **Claude API (Anthropic)** for process automation, using Spec-Driven Development (SDD)
+and written engineering rules to deliver
 faster without lowering the bar.
 
 ## 🧭 Experience
 
 - **Schaeffler Group**: 18 years in industrial process analysis (SAP, Lean): **−20% unplanned downtime**
-- **ASSA ABLOY Group**: 4+ years as Systems Analyst; **built AI agents that removed 50% of repetitive manual tasks.**
-- **Grupo OC**: full stack development, server administration, production deploys and backups
+- **ASSA ABLOY Group**: 4+ years as Systems Analyst; **built AI agents with the OpenAI API that removed 50% of repetitive manual tasks**, such as extracting ERP data for strategic decisions
+- **Grupo OC**: full stack development (CRM, messaging platform, 21 sites), AI agents with the Claude API, server administration, production deploys and backups
 
 ## 🎓 Education
 
@@ -49,7 +50,7 @@ Private repositories, built in collaboration with [@grupooc](https://github.com/
 | **Bot platform**: multitenant B2B chatbots, one backend serving many brands and sites | Author | Node.js · Docker |
 | **Corporate sites & sales landing pages**: 21 sites in production | SEO and web performance: load time cut from 9s to 3s, with more traffic and better Google rankings | SvelteKit · TypeScript |
 
-**How we work:** issue-driven development on GitHub Projects · Conventional Commits · pull requests with review ·
+**How we work:** Spec-Driven Development (SDD) · issue-driven development on GitHub Projects · Conventional Commits · pull requests with review ·
 automated tests (including XSS and access-control cases) · AI coding agents working under a written contract
 (`CLAUDE.md` / `AGENTS.md`) · documented production runbooks.
 
@@ -101,7 +102,10 @@ automated tests (including XSS and access-control cases) · AI coding agents wor
 
 **AI & ML**
 
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Spec-Driven Development](https://img.shields.io/badge/Spec--Driven_Development-555555?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-412991?style=flat-square)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
