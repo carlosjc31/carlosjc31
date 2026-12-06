@@ -118,6 +118,7 @@ automated tests (including XSS and access-control cases) · AI coding agents wor
 
 ## 🔭 Currently focused on
 
-- Multi-agent orchestration and **MCP** servers for business process automation
+- **AI agents** with the Claude API and **MCP** servers for business process automation
+- **Spec-Driven Development (SDD)**: specs that guide AI-assisted implementation, from requirement to pull request
 - Retrieval-augmented generation (RAG) with LangChain
 - Production observability and infrastructure as code
